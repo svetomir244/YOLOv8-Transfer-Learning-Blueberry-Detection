@@ -1,0 +1,9 @@
+matplotlib==3.10.9
+Pillow==12.3.0
+torch==2.6.0+cu126
+pandas==2.3.3
+ultralytics==8.4.220
+ipython==8.39.0
+PyYAML==6.0.4
+ipykernel==7.3.0
+torchvision==0.21.0+cu126
